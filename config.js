@@ -1,2 +1,2 @@
 console.log("console.js");
-console.log("version 2 updated");
+console.log("I have changed this");
